@@ -642,3 +642,15 @@ body.placeholder-night .placeholder-art img{width:100%;max-width:100%;max-height
     pointer-events:none;
   }
 }
+
+/* Performer Instagram links */
+.listening-credits a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s ease;
+}
+
+.listening-credits a:hover {
+  opacity: 0.6;
+}
