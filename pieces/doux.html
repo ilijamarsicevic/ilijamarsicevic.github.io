@@ -1,11 +1,53 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#d8d0c6" name="theme-color"/><title>doux — ili.yuh</title><link href="../style.css" rel="stylesheet"/><script defer="" src="../script.js"></script><script defer src="/analytics.js"></script><script defer src="/hd-thumbnails.js"></script></head>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#d8d0c6" name="theme-color"/><title>doux — ili.yuh</title><link href="../style.css" rel="stylesheet"/><script defer="" src="../script.js"></script><script defer src="/analytics.js"></script>
+<style id="native-youtube-players">
+
+iframe[data-iy-youtube-src] {
+    pointer-events: auto !important;
+    border: 0 !important;
+}
+
+/* Keep opening films full-width without cropping the controls. */
+body.listening-room .listening-film,
+body.doux-room .doux-film,
+body.simurgh-room .simurgh-film {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 200px !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+body.listening-room iframe#listening-hero-youtube,
+body.doux-room iframe#doux-hero-youtube,
+body.simurgh-room iframe#simurgh-hero-youtube {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    transform: none !important;
+    pointer-events: auto !important;
+}
+
+/* Disable old custom player overlays. */
+.iy-hd-poster,
+.djavo-poster {
+    display: none !important;
+}
+
+</style>
+
+</head>
 <body class="doux-room"><header class="site-header"><a class="wordmark" href="../index.html">ili.yuh</a><nav><a data-i18n="about" href="../about.html">about</a><button class="text-button" data-i18n="contact" id="contact-open" type="button">contact</button><button aria-label="switch language" class="text-button lang-switch" id="language-switch" type="button">en / sr</button></nav></header>
 <main class="piece-page doux-page">
 <div class="doux-heading"><p class="eyebrow" data-en="quartet / shoegaze · 2026" data-sr="kvartet / shoegaze · 2026">quartet / shoegaze · 2026</p><h1>doux</h1></div>
 <div class="doux-opening"><p class="doux-translation" data-room-lang="en">i usually don’t like to give my interpretations of my pieces when it’s not necessary, but for me doux feels like a disney story — a villain-to-hero arc — like something that can’t look at you suddenly hugs you, and you are very confused about it.</p><p class="doux-translation" data-room-lang="sr">obično ne volim da dajem svoja tumačenja dela kada to nije neophodno, ali meni doux zvuči kao diznijevska priča — prelazak od negativca do heroja — kao da te nešto što ne može ni da te pogleda odjednom zagrli, a ti si potpuno zbunjen.</p></div>
-<section aria-label="doux performance film" class="doux-film"><iframe allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen="" id="doux-hero-youtube" loading="eager" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/XwuQVBCiemg?autoplay=1&amp;mute=1&amp;enablejsapi=1&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;vq=hd1080&amp;origin=" title="doux — performance" data-iy-hd-poster="/images/hd-thumbnails/XwuQVBCiemg.jpg"></iframe><button aria-pressed="false" id="doux-sound-toggle" type="button">sound on</button><button aria-label="pause video" aria-pressed="true" id="doux-play-toggle" type="button">pause</button></section>
+<section aria-label="doux performance film" class="doux-film"><iframe allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen="" id="doux-hero-youtube" loading="eager" title="doux — performance" data-iy-hd-poster="/images/hd-thumbnails/XwuQVBCiemg.jpg" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/XwuQVBCiemg?controls=1&amp;playsinline=1&amp;rel=0&amp;autoplay=0&amp;fs=1" referrerpolicy="strict-origin-when-cross-origin"></iframe></section>
 <div class="doux-content"><section class="piece-copy doux-copy">
 <div class="doux-translation" data-room-lang="en">
 <p>i am still studying composition here at the royal conservatoire in the hague, and this was, in a way, a little experiment to try and combine my rock background with the “contemporary classical” world…</p>
@@ -20,7 +62,7 @@
 <div class="doux-demo"><div class="custom-player tape-player"><button aria-label="play or pause" class="play-toggle" type="button">▶</button><div class="player-main"><div class="player-title">doux — demo</div><input aria-label="seek" class="seek" max="100" min="0" step="0.1" type="range" value="0"/><div class="time"><span class="current-time">0:00</span><span class="duration">0:00</span></div></div><audio preload="none" src="../audio/doux-demo.mp3"></audio></div></div>
 <p class="doux-translation" data-room-lang="en">i had a really cool band together. they’re listed in the credits, in this video from our first rehearsal they really looked like a band. i miss the band.</p>
 <p class="doux-translation" data-room-lang="sr">okupio sam baš dobar bend. svi su navedeni u saradnicima, a na ovom snimku sa prve probe stvarno su izgledali kao bend. nedostaje mi taj bend.</p>
-<div class="doux-rehearsal"><iframe allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen="" loading="lazy" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/IoFdBrvtMRE?rel=0&amp;playsinline=1" title="doux — first rehearsal" data-iy-hd-poster="/images/hd-thumbnails/IoFdBrvtMRE.jpg"></iframe></div>
+<div class="doux-rehearsal"><iframe allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen="" loading="lazy" title="doux — first rehearsal" data-iy-hd-poster="/images/hd-thumbnails/IoFdBrvtMRE.jpg" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/IoFdBrvtMRE?rel=0&amp;playsinline=1&amp;autoplay=0&amp;controls=1&amp;fs=1" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <h2 data-i18n="credits">credits</h2><div class="doux-credits">
 <p><span data-en="bass" data-sr="bas">bass</span> — <a href="https://www.instagram.com/nori.makii/" rel="noopener noreferrer" target="_blank">nikita yakthumba</a></p>
 <p><span data-en="baritone guitar" data-sr="bariton gitara">baritone guitar</span> — <a href="https://www.instagram.com/igorbastaa/" rel="noopener noreferrer" target="_blank">igor basta</a></p>

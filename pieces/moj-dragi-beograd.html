@@ -7,7 +7,49 @@ body.placeholder-belgrade h1.belgrade-title {
 }
 
 </style>
-<script defer src="/hd-thumbnails.js"></script></head><body class="placeholder-room placeholder-belgrade"><header class="site-header"><a class="wordmark" href="../index.html">ili.yuh</a><nav><a href="../about.html" data-i18n="about">about</a><button class="text-button" id="contact-open" data-i18n="contact" type="button">contact</button><button class="text-button lang-switch" id="language-switch" type="button" aria-label="switch language">en / sr</button></nav></header><main class="piece-page belgrade-page">
+
+<style id="native-youtube-players">
+
+iframe[data-iy-youtube-src] {
+    pointer-events: auto !important;
+    border: 0 !important;
+}
+
+/* Keep opening films full-width without cropping the controls. */
+body.listening-room .listening-film,
+body.doux-room .doux-film,
+body.simurgh-room .simurgh-film {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 200px !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+body.listening-room iframe#listening-hero-youtube,
+body.doux-room iframe#doux-hero-youtube,
+body.simurgh-room iframe#simurgh-hero-youtube {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    transform: none !important;
+    pointer-events: auto !important;
+}
+
+/* Disable old custom player overlays. */
+.iy-hd-poster,
+.djavo-poster {
+    display: none !important;
+}
+
+</style>
+
+</head><body class="placeholder-room placeholder-belgrade"><header class="site-header"><a class="wordmark" href="../index.html">ili.yuh</a><nav><a href="../about.html" data-i18n="about">about</a><button class="text-button" id="contact-open" data-i18n="contact" type="button">contact</button><button class="text-button lang-switch" id="language-switch" type="button" aria-label="switch language">en / sr</button></nav></header><main class="piece-page belgrade-page">
   <h1 class="belgrade-title" data-en="my dear belgrade" data-sr="moj dragi beograd">my dear belgrade</h1>
   <figure class="belgrade-cover"><img src="../images/moj-dragi-beograd-cover.webp" alt="moj dragi beograd cover artwork" decoding="async"></figure>
   <div class="belgrade-listening">
@@ -33,7 +75,7 @@ body.placeholder-belgrade h1.belgrade-title {
       <p>lola novaković je oduvek bila i zauvek će ostati moja omiljena srpska pevačica. često slušam njene pesme. posebno volim <em>san ili java</em>. međutim, za ovu kompoziciju u prostornom zvuku izabrao sam njenu verziju pesme „moj dragi beograd” iz 1970. godine.</p>
     </div>
   </section>
-  <figure class="belgrade-video"><iframe data-iy-youtube-src="https://www.youtube-nocookie.com/embed/VDms2ValVH0?rel=0&amp;playsinline=1" title="lola novaković — moj dragi beograd" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-iy-hd-poster="/images/hd-thumbnails/VDms2ValVH0.jpg"></iframe></figure>
+  <figure class="belgrade-video"><iframe title="lola novaković — moj dragi beograd" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen data-iy-hd-poster="/images/hd-thumbnails/VDms2ValVH0.jpg" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/VDms2ValVH0?rel=0&amp;playsinline=1&amp;autoplay=0&amp;controls=1&amp;fs=1" referrerpolicy="strict-origin-when-cross-origin"></iframe></figure>
   <section class="belgrade-copy">
     <div class="belgrade-lang" data-room-lang="en">
       <p>i split the song into stems and experimented with sampling techniques that i was using in my daily practice when producing hip hop tracks, for example.</p>

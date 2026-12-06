@@ -30,14 +30,56 @@ body.bila-room figure.bila-video:not(.bila-hero) {
 }
 
 </style>
-<script defer src="/hd-thumbnails.js"></script></head>
+
+<style id="native-youtube-players">
+
+iframe[data-iy-youtube-src] {
+    pointer-events: auto !important;
+    border: 0 !important;
+}
+
+/* Keep opening films full-width without cropping the controls. */
+body.listening-room .listening-film,
+body.doux-room .doux-film,
+body.simurgh-room .simurgh-film {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 200px !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+body.listening-room iframe#listening-hero-youtube,
+body.doux-room iframe#doux-hero-youtube,
+body.simurgh-room iframe#simurgh-hero-youtube {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    transform: none !important;
+    pointer-events: auto !important;
+}
+
+/* Disable old custom player overlays. */
+.iy-hd-poster,
+.djavo-poster {
+    display: none !important;
+}
+
+</style>
+
+</head>
 <body class="placeholder-room placeholder-bila bila-room">
 <header class="site-header"><a class="wordmark" href="../index.html">ili.yuh</a><nav><a href="../about.html" data-i18n="about">about</a><button class="text-button" id="contact-open" data-i18n="contact" type="button">contact</button><button class="text-button lang-switch" id="language-switch" type="button" aria-label="switch language">en / sr</button></nav></header>
 <main class="piece-page bila-page">
   <div class="bila-heading"><h1>bila je - daze (2025)</h1></div>
   <figure class="bila-video bila-hero">
   <div class="bila-film bila-native-film">
-    <iframe class="bila-native-player" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen="" loading="eager" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/cbmAuFo6ScA?rel=0&amp;playsinline=1" title="daze — đavo" data-iy-hd-poster="/images/hd-thumbnails/cbmAuFo6ScA.jpg"></iframe>
+    <iframe class="bila-native-player" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen="" loading="eager" title="daze — đavo" data-iy-hd-poster="/images/hd-thumbnails/cbmAuFo6ScA.jpg" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/cbmAuFo6ScA?rel=0&amp;playsinline=1&amp;autoplay=0&amp;controls=1&amp;fs=1" referrerpolicy="strict-origin-when-cross-origin"></iframe>
     
     
   </div>
@@ -46,7 +88,7 @@ body.bila-room figure.bila-video:not(.bila-hero) {
 <p class="bila-lang" data-room-lang="sr"><strong>bila je</strong> je drugi ep mog srpskog indi rok benda <strong>daze</strong>, koji je nastao 2019. godine. pre ovog ep-a objavili smo <a href="https://bfan.link/bila-je?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacYWEX_9id1qtUi9cRSq0xm7Z2VpsA8Fo-HG3FeySV9f20oM0y6mL1Js5fP4A_aem_nZOFK5zcv7_PhAzoWCPrmQ" target="_blank" rel="noopener noreferrer">fever dream demo’s</a> 2024. godine. video ispod je spot za singl sa tog ep-a - white neon</p></section>
   <figure class="bila-video">
   <div class="bila-film bila-native-film">
-    <iframe class="bila-native-player" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen="" loading="lazy" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/FJSjtW1Xi08?rel=0&amp;playsinline=1&amp;start=89" title="daze — white neon"></iframe>
+    <iframe class="bila-native-player" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen="" loading="lazy" title="daze — white neon" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/FJSjtW1Xi08?rel=0&amp;playsinline=1&amp;start=89&amp;autoplay=0&amp;controls=1&amp;fs=1" referrerpolicy="strict-origin-when-cross-origin"></iframe>
   </div>
 </figure>
   <section class="bila-copy"><p class="bila-lang" data-room-lang="en">the second ep was recorded in the same environment as the first. as i wrote in the description for the white neon video (the single from the first ep):</p>
@@ -56,7 +98,7 @@ body.bila-room figure.bila-video:not(.bila-hero) {
   <h2 class="bila-video-heading">ruzmarin</h2>
   <figure class="bila-video">
   <div class="bila-film bila-native-film">
-    <iframe class="bila-native-player" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen="" loading="lazy" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/CaAE1D5kGqw?rel=0&amp;playsinline=1" title="daze — ruzmarin" data-iy-hd-poster="/images/hd-thumbnails/CaAE1D5kGqw.jpg"></iframe>
+    <iframe class="bila-native-player" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen="" loading="lazy" title="daze — ruzmarin" data-iy-hd-poster="/images/hd-thumbnails/CaAE1D5kGqw.jpg" data-iy-youtube-src="https://www.youtube-nocookie.com/embed/CaAE1D5kGqw?rel=0&amp;playsinline=1&amp;autoplay=0&amp;controls=1&amp;fs=1" referrerpolicy="strict-origin-when-cross-origin"></iframe>
   </div>
 </figure>
   <section class="bila-copy"><p class="bila-lang" data-room-lang="en">the ep came out on the 27th of june 2025. at the time, the student movement in serbia was very active and persistent. we gave full creative freedom to students from the faculty of dramatic arts in belgrade to shoot a video for ruzmarin, a song about police brutality.</p>
