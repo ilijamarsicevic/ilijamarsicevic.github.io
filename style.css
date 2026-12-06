@@ -607,3 +607,7 @@ body.placeholder-night .placeholder-page{max-width:1600px;padding-left:12px;padd
 body.placeholder-night .placeholder-art{max-width:min(1200px,98vw);width:100%;background:#000}
 body.placeholder-night .placeholder-art img{width:100%;max-width:100%;max-height:none;height:auto;object-fit:contain;box-shadow:none;background:#000}
 @media(max-width:600px){body.placeholder-night .placeholder-page{padding-left:5px;padding-right:5px}body.placeholder-night .placeholder-art{max-width:100%}body.placeholder-night .placeholder-art img{max-height:none}}
+
+/* v49: retain artwork during the existing expansion animation until video plays */
+.work-item.is-open:not(.is-playing):not(.image-only) .work-thumbnail img{opacity:1}
+.work-item.is-open:not(.is-playing) .thumbnail-video{opacity:0}

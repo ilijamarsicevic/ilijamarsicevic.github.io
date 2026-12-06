@@ -1,0 +1,22 @@
+/* v48 — isolated styling for my dear belgrade */
+body.placeholder-belgrade .belgrade-page{width:100%;max-width:1120px;margin:0 auto;padding:24px 32px 90px;overflow:visible}
+.belgrade-page .belgrade-title{font-size:clamp(20px,2.4vw,27px);font-weight:400;line-height:1.25;letter-spacing:-.03em;text-align:center;margin:0 auto 30px}
+.belgrade-cover{width:min(100%,680px);margin:0 auto 22px}
+.belgrade-cover img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;margin:auto}
+.belgrade-listening{max-width:610px;margin:0 auto 65px}
+.belgrade-listening .tape-player{margin:0 auto}
+.belgrade-copy{max-width:690px;margin:0 auto;font-size:clamp(15px,1.3vw,17px);line-height:1.85}
+.belgrade-copy p{margin:0 0 28px;line-height:inherit;color:inherit}
+.belgrade-copy a{text-decoration:underline;text-underline-offset:3px}
+.belgrade-video{width:min(100%,920px);margin:34px auto 42px;aspect-ratio:16/9;background:#171616}
+.belgrade-video iframe{display:block;width:100%;height:100%;border:0}
+.belgrade-movement-intro{margin-top:48px!important;margin-bottom:20px!important}
+.belgrade-movement{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;margin-bottom:20px}
+.belgrade-number{opacity:.7;font-variant-numeric:tabular-nums}
+.belgrade-movement p{margin:0}
+.belgrade-final{margin-top:50px!important}
+.belgrade-lang[data-room-lang="sr"]{display:none}
+html[lang="sr"] .belgrade-lang[data-room-lang="en"]{display:none}
+html[lang="sr"] .belgrade-lang[data-room-lang="sr"]{display:block}
+.belgrade-page .back-home{text-align:center;margin:70px auto 0}
+@media(max-width:650px){body.placeholder-belgrade .belgrade-page{padding:18px 20px 65px}.belgrade-page .belgrade-title{margin-bottom:24px}.belgrade-cover{margin-bottom:18px}.belgrade-listening{margin-bottom:45px}.belgrade-video{margin:24px auto 32px}.belgrade-movement{grid-template-columns:22px minmax(0,1fr);gap:6px}.belgrade-final{margin-top:35px!important}}

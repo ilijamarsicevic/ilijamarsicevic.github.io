@@ -1,0 +1,43 @@
+/* v44 — only the About page and bila je room */
+@media (max-width: 650px) {
+  .about-mosaic .mosaic-bottom {position:relative;margin-top:0;margin-bottom:32px;overflow:visible}
+  .about-mosaic .mosaic-bottom .photo-4-wrap {position:static}
+  .about-mosaic .photographer-hint {position:absolute;top:calc(100% + 10px);bottom:auto;left:50%;transform:translateX(-50%);width:max-content;max-width:100%;font-size:11px;line-height:1.35;color:#000;text-align:center;white-space:normal}
+}
+.bila-page{max-width:none;padding:25px 0 95px;overflow:hidden}
+.bila-heading{max-width:1120px;margin:0 auto;padding:0 48px}
+.bila-heading h1{font-size:clamp(34px,5.5vw,70px);font-weight:500;line-height:1.12;margin:0 0 32px}
+.bila-video{width:min(100%,1100px);margin:38px auto 44px}
+.bila-video.bila-hero{width:100%;margin-top:0}
+.bila-film{position:relative;overflow:hidden;background:#171516;aspect-ratio:16/9;isolation:isolate}
+.bila-hero .bila-film{max-height:82vh}
+.bila-frame,.bila-frame iframe,.bila-poster{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.bila-frame{pointer-events:none}
+.bila-poster{object-fit:cover;opacity:.85}
+.bila-film.is-loaded .bila-poster{visibility:hidden}
+.bila-film button{position:absolute;z-index:5;border:0;background:rgba(0,0,0,.4);color:#fff;font:inherit;font-size:13px;padding:8px 12px;cursor:pointer;text-shadow:0 1px 8px #000}
+.bila-film button:focus-visible{outline:2px solid white;outline-offset:3px}
+.bila-sound{top:14px;right:18px}.bila-play{bottom:14px;left:18px}
+.bila-fallback{text-align:center;font-size:11px;opacity:.72;margin-top:8px}
+.bila-fallback a,.bila-copy a{text-decoration:underline;text-underline-offset:3px}
+.bila-copy{max-width:740px;margin:0 auto;padding:0 25px;font-size:clamp(15px,1.3vw,17px);line-height:1.85}
+.bila-copy p{margin:0 0 24px;color:inherit}
+.bila-quote{margin:20px 0 40px;padding-left:22px;border-left:1px solid rgba(30,20,20,.36);font-style:italic;line-height:1.8}
+.bila-video-heading{text-align:center;font-size:24px;font-weight:500;margin:44px auto -18px}
+.bila-credits{margin-top:72px}
+.bila-credits h2{font-size:25px;font-weight:500;margin:0 0 20px}
+.bila-credits h3{font-size:20px;font-weight:500;margin:42px 0 16px}
+.bila-credit-group p{margin:0 0 8px;overflow-wrap:anywhere}
+.bila-page .back-home{text-align:center;margin:75px auto 0}
+.bila-lang[data-room-lang="sr"]{display:none}
+html[lang="sr"] .bila-lang[data-room-lang="en"]{display:none}
+html[lang="sr"] .bila-lang[data-room-lang="sr"]{display:block}
+@media(max-width:650px){.bila-page{padding:18px 0 65px}.bila-heading{padding:0 20px}.bila-heading h1{margin-bottom:22px;letter-spacing:-1.3px}.bila-video{margin:28px auto 32px}.bila-copy{padding:0 20px}.bila-hero .bila-film{max-height:none}.bila-film button{font-size:12px;padding:5px 8px}.bila-sound{top:10px;right:12px}.bila-play{bottom:10px;left:12px}.bila-video-heading{margin:32px auto -12px}.bila-credits{margin-top:54px}}
+
+/* v46 — bila je only */
+body.bila-room{background:radial-gradient(ellipse at 76% 18%,rgba(244,186,202,.43),transparent 65%),radial-gradient(ellipse at 18% 84%,rgba(248,216,224,.64),transparent 66%),linear-gradient(145deg,#fff5f7,#f3d9e2 58%,#fbe9ed);background-attachment:fixed}
+body.bila-room .bila-heading{text-align:center}
+body.bila-room .bila-heading h1{font-size:clamp(28px,3.8vw,48px);font-weight:500;line-height:1.15;letter-spacing:-.045em;text-align:center;margin:0 auto 30px}
+body.bila-room .bila-native-film{aspect-ratio:16/9;max-height:none;isolation:isolate}
+body.bila-room .bila-native-player{position:absolute;inset:0;width:100%;height:100%;display:block;border:0;pointer-events:auto}
+@media(max-width:650px){body.bila-room .bila-heading h1{font-size:30px;letter-spacing:-.04em;margin-bottom:22px}}

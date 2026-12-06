@@ -13,24 +13,28 @@ function defaultLanguage(){
  return serbianLanguages.includes(primary)||nearbyRegions.includes(region)?'sr':'en';
 }
 let lang=localStorage.getItem('iliyuh-lang')||defaultLanguage();applyLanguage(lang);document.querySelector('#language-switch')?.addEventListener('click',()=>{lang=lang==='en'?'sr':'en';applyLanguage(lang)});
-// homepage: click a row to expand its cover into a playing film.
-// Sound is requested only in response to a real click (browser autoplay rules).
+// v49: load homepage video on click; preserve the cover until playback begins.
 const items=document.querySelectorAll('.work-item');
 items.forEach(item=>{
+  const video=item.querySelector('.thumbnail-video');
+  video?.addEventListener('playing',()=>{if(item.classList.contains('is-open'))item.classList.add('is-playing');});
+  video?.addEventListener('error',()=>item.classList.remove('is-playing'));
   item.querySelector('.work-trigger').addEventListener('click',()=>{
     const opening=!item.classList.contains('is-open');
     items.forEach(other=>{
-      other.classList.remove('is-open');
+      other.classList.remove('is-open','is-playing');
       other.querySelector('.work-trigger').setAttribute('aria-expanded','false');
       const v=other.querySelector('.thumbnail-video');
-      if(v){v.pause();v.currentTime=0;}
+      if(v){v.pause();if(v.readyState>0)v.currentTime=0;}
     });
-    if(opening){
-      item.classList.add('is-open');
-      item.querySelector('.work-trigger').setAttribute('aria-expanded','true');
-      const video=item.querySelector('.thumbnail-video');
-      if(video){video.muted=false;video.volume=0.85;video.play().catch(()=>{});}
-    }
+    if(!opening)return;
+    item.classList.add('is-open');
+    item.querySelector('.work-trigger').setAttribute('aria-expanded','true');
+    if(!video)return;
+    const source=video.querySelector('source[data-src]');
+    if(source&&!source.hasAttribute('src')){source.src=source.dataset.src;video.load();}
+    video.muted=false;video.volume=0.85;
+    video.play().catch(()=>{item.classList.remove('is-playing');});
   });
 });
 // contact overlay
@@ -50,16 +54,6 @@ document.querySelectorAll('img[data-cover]').forEach(img=>{
 });
 // streaming links are placeholders until you paste real URLs.
 document.querySelectorAll('a.placeholder-link').forEach(a=>a.addEventListener('click',e=>{if(a.getAttribute('href')==='#')e.preventDefault()}));
-// Try alternative snippet formats when a browser cannot load the default .mp4.
-document.querySelectorAll('.thumbnail-video').forEach(video=>{
-  const source=video.querySelector('source');
-  if(!source)return;
-  const base=source.getAttribute('src').replace(/\.[^.]+$/, '');
-  const formats=[['mp4','video/mp4'],['webm','video/webm'],['mov','video/quicktime']];
-  let next=0;
-  video.addEventListener('error',()=>{if(++next<formats.length){source.src=base+'.'+formats[next][0];source.type=formats[next][1];video.load();}});
-});
-
 // Keep the about page's biography and production credits in the exact same
 // position in either language, including on narrow screens. Measure both
 // translations at the actual available width, then reserve the taller height.
