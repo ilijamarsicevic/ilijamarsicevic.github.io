@@ -156,7 +156,10 @@
         frame.srcdoc = `<!doctype html>
           <html lang="${sr ? 'sr' : 'en'}">
           <meta name="viewport" content="width=device-width">
-          <body style="margin:0;background:#171717;color:white;
+          <body style="margin:0;background:${frame.dataset.iyHdPoster
+              ? "linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),url('" +
+                frame.dataset.iyHdPoster + "') center/cover no-repeat"
+              : "#171717"};color:white;
             display:grid;place-items:center;min-height:100vh;
             font:13px Futura,Arial,sans-serif;text-align:center">
             <div style="padding:20px">
